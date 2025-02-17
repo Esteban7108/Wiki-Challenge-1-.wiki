@@ -7,7 +7,7 @@ Además, se implementó una detección dinámica del gas en la que el sistema es
 
 * **Advertencia de gas:** Se activa cuando la concentración de gas aumenta en un 20% sobre el valor base.
 
-* **Alarma de fuego:¨¨ Se activa cuando la concentración de gas aumenta en un 30% sobre el valor base.
+* **Alarma de fuego:** Se activa cuando la concentración de gas aumenta en un 30% sobre el valor base.
 
 El sistema se probó en tres condiciones diferentes para verificar su capacidad de detección y activación de alertas:
 
