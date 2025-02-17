@@ -9,3 +9,6 @@ Diagrama de Bloques
 
 ![image](https://github.com/user-attachments/assets/a9d346db-054d-4546-a162-e4d93ad6501b)
 
+
+![image](https://github.com/user-attachments/assets/b2d15afb-c0d6-4df8-aad8-016708105b5d)
+
