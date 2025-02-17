@@ -12,3 +12,6 @@ Diagrama de Bloques
 
 ![image](https://github.com/user-attachments/assets/b2d15afb-c0d6-4df8-aad8-016708105b5d)
 
+
+![Imagen de WhatsApp 2025-02-16 a las 21 34 30_27f13011](https://github.com/user-attachments/assets/d32e984a-b3c0-4cc3-9836-66aa846bcd17)
+
