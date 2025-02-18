@@ -38,3 +38,4 @@ Si se detecta una condición de advertencia o peligro, el microcontrolador activ
 
 ![Imagen de WhatsApp 2025-02-17 a las 19 34 22_dd7b9a0f](https://github.com/user-attachments/assets/3aee1162-a304-4a88-ad4d-a174540eea54)
 
+El sistema funciona midiendo constantemente las variables ambientales mediante sensores, procesando la información en el microcontrolador y activando alarmas visuales y sonoras en caso de detectar un incendio.
