@@ -49,5 +49,5 @@ El sistema funciona midiendo constantemente las variables ambientales mediante s
 ### Estándares de Sensores y Electrónica:
 * **IEEE 1451:** Interfaces de sensores inteligentes para interoperabilidad y precisión
 ### **Estándares de Comunicación y Datos:** 
-* **I2C:** Protocolos de comunicación entre sensores y microcontrolador
+* **I2C:** Protocolos de comunicación entre sensores y microcontrolador [3, 8]
 
