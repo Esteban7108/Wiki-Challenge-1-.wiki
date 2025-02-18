@@ -4,6 +4,8 @@
 
 [3] J. A. Becerra Gómez, “Aplicación a sistemas inteligentes de transporte del estándar IEEE 1451 en la integración de sistemas empotrados y sensores. Desarrollo de entidades y librerías software para NCAP y TIM.”, Proyecto fin de carrera, Univ. Sevilla, Sevilla, 2010. Accedido el 17 de febrero de 2025. [En línea]. Disponible: https://biblus.us.es/bibing/proyectos/abreproy/11904
 
+[4]  RTVE Noticias, "Los incendios forestales, un peligro cada vez mayor", YouTube, 29 de julio de 2022. [Online]. Available: https://www.youtube.com/watch?v=DrGt9QvT8KU. [Accessed: 17-Feb-2025].
+
 OpenWeather. “Bogotá Climate Data During El Niño,” [Online]. Available: https://ogabogota.unal.edu.co/wp-content/uploads/2024/04/Reporte_Atmosferico-del-mes-de-enero.pdf. Accessed: Feb. 2025.
 
 MQ-2 Gas Sensor Datasheet, “Technical Specification and Calibration,” Henan Hanwei Electronics Co., Ltd., [Online]. Available: https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-2.pdf. Accessed: Feb. 2025.
