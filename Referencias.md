@@ -1,1 +1,1 @@
---
+[1] Oracle, "What is the Internet of Things (IoT)?", Oracle.com, 2024. [Online]. Available: https://www.oracle.com/mx/internet-of-things/. [Accessed: 17-Feb-2025].
