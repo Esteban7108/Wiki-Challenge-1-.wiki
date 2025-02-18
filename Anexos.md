@@ -199,3 +199,33 @@ Esta función se ejecuta una sola vez cuando el sistema enciende. Su propósito 
 * GAS_WARNING → 20% más que el valor inicial.
 
 * GAS_THRESHOLD → 30% más que el valor inicial.
+
+### loop() – Ciclo principal del sistema
+
+Esta función se ejecuta continuamente y realiza la detección de incendios, mostrando los resultados en la pantalla LCD y en el monitor serie.
+
+Lo que hace esta función:
+
+* Lee los valores actuales de los sensores:
+* Temperatura desde el sensor DS18B20.
+* Concentración de gas desde el MQ-2.
+* Detección de llama desde el sensor de llama.
+* Humedad desde el sensor correspondiente.
+* Llama a la función checkFire() para evaluar si hay fuego o una advertencia de gas.
+* Imprime la información en el monitor serie para depuración.
+* Actualiza la pantalla LCD con la temperatura, concentración de gas y estado del sistema (normal, advertencia o alarma).
+* Mantiene un pequeño retraso (delay(500)) para evitar lecturas excesivamente rápidas.
+
+### checkFire() – Verifica si hay incendio o advertencia
+
+Esta función evalúa si el sistema debe activar una advertencia o alarma de incendio basándose en los sensores.
+
+* Verifica el aumento de temperatura respecto a la temperatura base.
+* Verifica si el gas ha superado los umbrales de advertencia o alarma.
+* Verifica si el sensor de llama detecta fuego directo.
+* Activa los LEDs y el buzzer según la detección:
+* LED rojo y buzzer activados si hay fuego.
+* LED azul para advertencia de gas.
+* LED verde si el ambiente es seguro.
+* Devuelve true si se detectó un incendio, false en caso contrario.
+
