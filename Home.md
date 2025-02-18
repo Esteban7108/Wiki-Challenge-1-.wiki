@@ -5,10 +5,11 @@ Welcome to the Wiki-Challenge-1- wiki!
 
 
 ## Resumen General
-El presente proyecto tiene como objetivo el desarrollo de un sistema IoT para la detección temprana de incendios en los cerros orientales de Bogotá. La solución propuesta permite el monitoreo en tiempo real de variables ambientales críticas como temperatura, concentración de gases inflamables, presencia de humo y detección de llamas. El sistema está basado en un microcontrolador que procesa los datos recogidos por los sensores y genera alertas visuales y sonoras en caso de detectar condiciones que puedan indicar un incendio.
+El presente proyecto tiene como objetivo el desarrollo de un sistema IoT para la detección temprana de incendios en los cerros orientales de Bogotá. El Internet de las Cosas (IoT) se refiere a la interconexión de dispositivos físicos equipados con sensores, software y otras tecnologías que permiten el intercambio de datos y la automatización de procesos [1].
+
+La solución propuesta permite el monitoreo en tiempo real de variables ambientales críticas como temperatura, concentración de gases inflamables, presencia de humo y detección de llamas. El sistema está basado en un microcontrolador que procesa los datos recogidos por los sensores y genera alertas visuales y sonoras en caso de detectar condiciones que puedan indicar un incendio.
 
 Esta solución ha sido diseñada para operar de manera in situ, sin depender de redes de comunicación externas, facilitando una respuesta rápida y eficaz para minimizar los daños ambientales y proteger a las comunidades cercanas.
-
 ## Motivación
 Los incendios forestales en los cerros orientales de Bogotá representan una grave amenaza para el ecosistema y la seguridad de las comunidades cercanas. En los últimos años, estos incidentes han incrementado en frecuencia e intensidad debido a factores como la sequía y la actividad humana. Actualmente, la detección de incendios depende en gran medida de reportes visuales, lo que genera demoras en la respuesta y aumenta el riesgo de propagación del fuego.
 
