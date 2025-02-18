@@ -229,3 +229,10 @@ Esta función evalúa si el sistema debe activar una advertencia o alarma de inc
 * LED verde si el ambiente es seguro.
 * Devuelve true si se detectó un incendio, false en caso contrario.
 
+![image](https://github.com/user-attachments/assets/29e30c5b-d2aa-4f5e-bf7d-0270db1103b5)
+
+
+![image](https://github.com/user-attachments/assets/5848e38b-a728-403b-ab1f-0ee37ae96daf)
+
+
+![image](https://github.com/user-attachments/assets/b0e3d237-d720-4252-bc99-e84211be0007)
