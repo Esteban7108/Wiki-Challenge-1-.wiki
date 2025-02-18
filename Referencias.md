@@ -19,3 +19,7 @@ World Health Organization (WHO), Air Pollution and Health: Exposure to Carbon Mo
 Red+ Noticias, "EN VIVO: Se prenden los cerros orientales de Bogotá, videos y fotos muestran la columna de humo por el incendio", Red+ Noticias, 23 de enero de 2025. [Online]. Available: https://redmas.com.co/EN-VIVO--Se-prenden-los-cerros-orientales-de-Bogota-Videos-y-fotos-muestran-la-columna-de-humo-por-el-incendio-lb202501230001.html. [Accessed: 17-Feb-2025].
 
 Meteoblue, "Archivo climático y datos meteorológicos históricos para Bogotá", Meteoblue, 22 de enero de 2024. [Online]. Available: https://www.meteoblue.com/es/tiempo/historyclimate/weatherarchive/bogot%C3%A1_colombia_3688689. [Accessed: 17-Feb-2025].
+
+
+[2] “Tecnología IoT, clave para la prevención de incendios y sus riesgos”. AlfaIOT. Accedido el 18 de febrero de 2025. [En línea]. Disponible: https://alfaiot.com/actualidad-iot/tecnologia-iot-clave-para-la-prevencion-de-incendios-y-sus-riesgos/
+[3] J. A. Becerra Gómez, “Aplicación a sistemas inteligentes de transporte del estándar IEEE 1451 en la integración de sistemas empotrados y sensores. Desarrollo de entidades y librerías software para NCAP y TIM.”, Proyecto fin de carrera, Univ. Sevilla, Sevilla, 2010. Accedido el 17 de febrero de 2025. [En línea]. Disponible: https://biblus.us.es/bibing/proyectos/abreproy/11904
