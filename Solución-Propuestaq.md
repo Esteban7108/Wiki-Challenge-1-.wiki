@@ -7,7 +7,9 @@ Se optó por el uso exclusivo de Arduino, evitando otros microcontroladores y ma
 
 Diagrama de Bloques
 
-![image](https://github.com/user-attachments/assets/a9d346db-054d-4546-a162-e4d93ad6501b)
+
+![Diagrama de bloquesFInal](https://github.com/user-attachments/assets/38e3686c-e992-4afa-a9d2-98a6259ee56c)
+
 
 
 ![DiagramaDeBloques2Final](https://github.com/user-attachments/assets/a324e945-744e-4266-9cbd-087c38facd92)
