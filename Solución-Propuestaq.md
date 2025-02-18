@@ -36,6 +36,12 @@ Si se detecta una condición de advertencia o peligro, el microcontrolador activ
 * **LED RGB:** Indica el estado del sistema (verde: normal, naranja: advertencia, rojo: incendio).
 * **Buzzer:** Emite una alarma sonora en caso de incendio.
 
+## Criterios de diseño establecidos:
+* **Fiabilidad y Precision:** Uso de sensores calibrados para garantizar lecturas precisas de temperatura, humedad, gases y llamas, detectando incendios con la ayuda de combinar diferentes parámetros (temperatura, gas y llama).
+* **Tiempo Real y Respuesta Rapida:** Procesamiento eficiente de datos con el Arduino Uno R3, además de tener una actualización constante de mediciones con tiempos de muestreo adecuados para minimizar retardos.
+* **Notificaciones In Situ:** Implementación de alarmas visuales (LED RGB) y sonoras (buzzer), visualización en tiempo real de variables en una pantalla LCD, sin depende de redes de comunicación.
+
+
 ![Imagen de WhatsApp 2025-02-17 a las 19 34 22_dd7b9a0f](https://github.com/user-attachments/assets/3aee1162-a304-4a88-ad4d-a174540eea54)
 
 El sistema funciona midiendo constantemente las variables ambientales mediante sensores, procesando la información en el microcontrolador y activando alarmas visuales y sonoras en caso de detectar un incendio.
