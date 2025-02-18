@@ -1,9 +1,3 @@
-Welcome to the Wiki-Challenge-1- wiki!
-* Esteban Díaz Vargas
-* Juan Pablo Moreno Patarroyo
-* Daniel Ramírez Chinchilla
-
-
 ## Resumen General
 El presente proyecto tiene como objetivo el desarrollo de un sistema IoT para la detección temprana de incendios en los cerros orientales de Bogotá. El Internet de las Cosas (IoT) se refiere a la interconexión de dispositivos físicos equipados con sensores, software y otras tecnologías que permiten el intercambio de datos y la automatización de procesos [1].
 
