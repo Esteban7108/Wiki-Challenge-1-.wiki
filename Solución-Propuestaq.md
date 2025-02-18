@@ -20,7 +20,7 @@ Se optó por el uso exclusivo de Arduino, evitando otros microcontroladores y ma
 ### Percepción:
 
 Este bloque se encarga de medir las variables ambientales que pueden indicar un incendio. Donde utilizamos sensores como:
-* ** DTH11:** Mide la humedad del ambiente.
+* **DTH11:** Mide la humedad del ambiente.
 * **MQ-2:** Detecta la presencia de gases inflamables.
 * **KY026:** Identifica la presencia de una llama.
 * **DS18B20:** Registra la temperatura ambiental.
