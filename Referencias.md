@@ -1,4 +1,6 @@
 [1] Oracle, "What is the Internet of Things (IoT)?", Oracle.com, 2024. [Online]. Available: https://www.oracle.com/mx/internet-of-things/. [Accessed: 17-Feb-2025].
+[2] “Tecnología IoT, clave para la prevención de incendios y sus riesgos”. AlfaIOT. Accedido el 18 de febrero de 2025. [En línea]. Disponible: https://alfaiot.com/actualidad-iot/tecnologia-iot-clave-para-la-prevencion-de-incendios-y-sus-riesgos/
+[3] J. A. Becerra Gómez, “Aplicación a sistemas inteligentes de transporte del estándar IEEE 1451 en la integración de sistemas empotrados y sensores. Desarrollo de entidades y librerías software para NCAP y TIM.”, Proyecto fin de carrera, Univ. Sevilla, Sevilla, 2010. Accedido el 17 de febrero de 2025. [En línea]. Disponible: https://biblus.us.es/bibing/proyectos/abreproy/11904
 
 OpenWeather. “Bogotá Climate Data During El Niño,” [Online]. Available: https://ogabogota.unal.edu.co/wp-content/uploads/2024/04/Reporte_Atmosferico-del-mes-de-enero.pdf. Accessed: Feb. 2025.
 
@@ -21,5 +23,3 @@ Red+ Noticias, "EN VIVO: Se prenden los cerros orientales de Bogotá, videos y f
 Meteoblue, "Archivo climático y datos meteorológicos históricos para Bogotá", Meteoblue, 22 de enero de 2024. [Online]. Available: https://www.meteoblue.com/es/tiempo/historyclimate/weatherarchive/bogot%C3%A1_colombia_3688689. [Accessed: 17-Feb-2025].
 
 
-[2] “Tecnología IoT, clave para la prevención de incendios y sus riesgos”. AlfaIOT. Accedido el 18 de febrero de 2025. [En línea]. Disponible: https://alfaiot.com/actualidad-iot/tecnologia-iot-clave-para-la-prevencion-de-incendios-y-sus-riesgos/
-[3] J. A. Becerra Gómez, “Aplicación a sistemas inteligentes de transporte del estándar IEEE 1451 en la integración de sistemas empotrados y sensores. Desarrollo de entidades y librerías software para NCAP y TIM.”, Proyecto fin de carrera, Univ. Sevilla, Sevilla, 2010. Accedido el 17 de febrero de 2025. [En línea]. Disponible: https://biblus.us.es/bibing/proyectos/abreproy/11904
