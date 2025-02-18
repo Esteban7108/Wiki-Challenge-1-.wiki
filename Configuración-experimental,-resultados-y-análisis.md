@@ -1,4 +1,10 @@
 # Configuración Experimental
+
+## Primero se realizó un pequeño modelo en TinkerCAD para tener referencia del trabajo [4] 
+
+![image](https://github.com/user-attachments/assets/dd8a2199-6d67-4325-b9a5-7a7d26c7778a)
+
+
 Para validar el funcionamiento del prototipo, se realizaron pruebas en un ambiente controlado dentro de un salón de clases. La temperatura inicial del entorno fue de 21.12°C y la lectura inicial del sensor de gas MQ-2 fue de 410.
 ![image](https://github.com/user-attachments/assets/0ef641d2-f4dd-4329-b8ae-eef3c2a0d681)
 
