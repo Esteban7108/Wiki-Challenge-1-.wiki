@@ -2,9 +2,11 @@
 
 https://www.tinkercad.com/things/8ZH3NqDQ4M8-bodacious-migelo
 
+## Código fuente
+
 El código fuente desarrollado para la aplicación se encuentra disponible como fichero de extensión .INO en el presente repositorio. A continuación se presenta una explicación de la lógica de funcionamiento del programa.
 
-## Explicación
+### Explicación
 
  ### **setup() – Configuración inicial del sistema**
 
