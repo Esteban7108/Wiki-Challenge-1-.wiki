@@ -10,7 +10,7 @@ Diagrama de Bloques
 ![image](https://github.com/user-attachments/assets/a9d346db-054d-4546-a162-e4d93ad6501b)
 
 
-![image](https://github.com/user-attachments/assets/b2d15afb-c0d6-4df8-aad8-016708105b5d)
+![DiagramaDeBloques2Final](https://github.com/user-attachments/assets/a324e945-744e-4266-9cbd-087c38facd92)
 
 
 ![Imagen de WhatsApp 2025-02-17 a las 19 34 22_dd7b9a0f](https://github.com/user-attachments/assets/3aee1162-a304-4a88-ad4d-a174540eea54)
