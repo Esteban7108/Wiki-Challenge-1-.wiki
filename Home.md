@@ -22,7 +22,8 @@ El desarrollo de este sistema IoT se justifica por su capacidad de prevención y
 *  Minimización de pérdidas ambientales y económicas: Al prevenir la expansión del fuego, se protegen ecosistemas y recursos naturales.
 * Accesibilidad y costo eficiente: Se implementa con tecnología accesible y componentes de bajo costo, facilitando su escalabilidad y replicabilidad en otras zonas vulnerables.
 
-Estructura de la Documentación
+## Estructura de la Documentación
+
 La documentación del proyecto se ha organizado en secciones que detallan el diseño, implementación, validación y análisis de la solución, facilitando su comprensión y replicabilidad.
 1.  Resumen General, Motivación, Justificación y Estructura de la Documentación
 2. Solución Propuesta
