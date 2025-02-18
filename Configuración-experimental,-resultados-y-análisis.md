@@ -1,13 +1,24 @@
 # Configuración Experimental
 Para validar el funcionamiento del prototipo, se realizaron pruebas en un ambiente controlado dentro de un salón de clases. La temperatura inicial del entorno fue de 21.12°C y la lectura inicial del sensor de gas MQ-2 fue de 410.
+![image](https://github.com/user-attachments/assets/0ef641d2-f4dd-4329-b8ae-eef3c2a0d681)
+
 
 Dado que las pruebas no se podían realizar en las condiciones reales de los cerros orientales de Bogotá (8°C - 13°C), se implementó una lógica que permite detectar incrementos abruptos de temperatura en relación con la temperatura base medida en tiempo real. De esta forma, el sistema se adapta automáticamente a su entorno inicial y detecta anomalías en cualquier condición de temperatura.
 
 Además, se implementó una detección dinámica del gas en la que el sistema establece sus propios umbrales en función de la lectura inicial del sensor.
 
 * **Advertencia de gas:** Se activa cuando la concentración de gas aumenta en un 20% sobre el valor base.
+![Peligro](https://github.com/user-attachments/assets/4351d965-dac6-42f0-b839-79bc63cdebc5)
+
 
 * **Alarma de fuego:** Se activa cuando la concentración de gas aumenta en un 30% sobre el valor base.
+
+![image](https://github.com/user-attachments/assets/90bb5cbc-ba33-4570-ac63-ed573e8adbae)
+
+
+
+
+
 
 El sistema se probó en tres condiciones diferentes para verificar su capacidad de detección y activación de alertas:
 
